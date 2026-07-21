@@ -7,12 +7,12 @@ import { supabase } from "./supabase.js";
 // database rows reference tenants to buildings by this id.
 // ---------------------------------------------------------------
 const BUILDINGS = [
-  { id: "B1", name: "Maqam 953", address: "14 Sunrise Ave" },
-  { id: "B2", name: "Greenfield Flats", address: "22 Greenfield Rd" },
-  { id: "B3", name: "Palm Heights", address: "8 Palm Drive" },
-  { id: "B4", name: "Riverside Towers", address: "101 River Rd" },
-  { id: "B5", name: "Oakwood Estate", address: "55 Oakwood Lane" },
-  { id: "B6", name: "Maple Gardens", address: "30 Maple St" },
+  { id: "B1", name: "MAQAM 953", address: "14 Sunrise Ave" },
+  { id: "B2", name: "LULU MURUBBA", address: "22 Greenfield Rd" },
+  { id: "B3", name: "JIMI 15", address: "8 Palm Drive" },
+  { id: "B4", name: "JIMI MURAIJEEB 15", address: "101 River Rd" },
+  { id: "B5", name: "KUWAITAT 97", address: "55 Oakwood Lane" },
+  { id: "B6", name: "NIYADAT 16", address: "30 Maple St" },
 ];
 
 const LOOKS_LIKE_PLACEHOLDER =
